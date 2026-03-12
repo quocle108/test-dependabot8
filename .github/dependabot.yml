@@ -15,10 +15,9 @@ updates:
     target-branch: "develop"
     schedule:
       interval: "weekly"
-      day: "monday"
     open-pull-requests-limit: 10
     reviewers:
-      - "quocle108"
+      - "jonathunne"
     assignees:
       - "quocle108"
     labels:
